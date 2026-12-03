@@ -1456,11 +1456,11 @@ S8050三极管字面朝向自己，[引脚](http://www.so.com/s?q=%E5%BC%95%E8%8
 
 实验器材
 
-|![](media/ca29d1bc5c3eee0b3d971b39220c4d6d.png)|![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg)|![](media/5ee7a61fcdcfb60641a3646bdb2c71d9.png)|![](media/1f75f6b443ad7d7f8050adc2ef3b2cb7.png)|![](media/8386518faa484e3b1c57285c59764711.png)|![](media/bcaf3275da78dc412506c7000045271e.png)|
-|-|-|-|-|-|-|
-|micro：bit主板×1|keyes micro bit 传感器V2扩展板|有源蜂鸣器×1|2.4KΩ 电阻×1|公对母杜邦若干|面包板连接线若干|
-|![](media/6f69c5ad1e22848efa6bb27ec147444e.png)|![](media/a08c85c4c619b82b2319e608bc74ad01.png)|![](media/e20985bf8a60ca6aa80c9c5c07ae0684.jpg)|![](media/3d18ab4e2613d0c0382df09cae389040.jpg)|![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png)||
-|S8050三极管×1|面包板×1|micro USB数据线×1|6节5号AA电池盒×1|5号AA电池×6||
+| ![](media/ca29d1bc5c3eee0b3d971b39220c4d6d.png) | ![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg) | ![](media/5ee7a61fcdcfb60641a3646bdb2c71d9.png) | ![](media/1f75f6b443ad7d7f8050adc2ef3b2cb7.png) | ![](media/8386518faa484e3b1c57285c59764711.png) | ![](media/bcaf3275da78dc412506c7000045271e.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板×1                                | keyes micro bit 传感器V2扩展板                  | 有源蜂鸣器×1                                    | 2.4KΩ 电阻×1                                    | 公对母杜邦若干                                  | 面包板连接线若干                                |
+| ![](media/6f69c5ad1e22848efa6bb27ec147444e.png) | ![](media/a08c85c4c619b82b2319e608bc74ad01.png) | ![](media/e20985bf8a60ca6aa80c9c5c07ae0684.jpg) | ![](media/3d18ab4e2613d0c0382df09cae389040.jpg) | ![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png) |                                                 |
+| S8050三极管×1                                   | 面包板×1                                        | micro USB数据线×1                               | 6节5号AA电池盒×1                                | 5号AA电池（套件不包含，需要自备）×6             |                                                 |
 
 实验原理图：
 
@@ -1538,11 +1538,11 @@ S8050三极管字面朝向自己，[引脚](http://www.so.com/s?q=%E5%BC%95%E8%8
 
 实验器材：
 
-|![](media/ca29d1bc5c3eee0b3d971b39220c4d6d.png)|![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg)|![](media/29b7620eea2fe1d97903c6d555b9ba57.png)|![](media/4559c34b67ae86c0955f574f68857737.png)|![](media/bf34e831690ed477ea2f2998a0e0e348.jpg)|![](media/a279ff1f9b6fccdd6cd25fa982a5c868.png)|
-|-|-|-|-|-|-|
-|micro：bit主板×1|keyes micro bit 传感器V2扩展板|无源蜂鸣器×1|2.4KΩ电阻×1|51Ω电阻×1|面包板连接线若干|
-|![](media/fafcb6686704ebe7a59f248b38db7699.png)|![](media/034df31c94a5fda83f4d81cb4f03b0e7.png)|![](media/8386518faa484e3b1c57285c59764711.png)|![](media/25213e86ad71f74fb7331389a46b99b5.jpg)|![](media/252218acc824556deded0388b02a891d.jpg)|![](media/1436a5779d7f3eb3792c3ebc2d53afd3.png)|
-|S8050三极管×1|面包板×1|公对母杜邦若干|micro USB数据线×1|6节5号AA电池盒×1|5号AA电池×6|
+| ![](media/ca29d1bc5c3eee0b3d971b39220c4d6d.png) | ![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg) | ![](media/29b7620eea2fe1d97903c6d555b9ba57.png) | ![](media/4559c34b67ae86c0955f574f68857737.png) | ![](media/bf34e831690ed477ea2f2998a0e0e348.jpg) | ![](media/a279ff1f9b6fccdd6cd25fa982a5c868.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板×1                                | keyes micro bit 传感器V2扩展板                  | 无源蜂鸣器×1                                    | 2.4KΩ电阻×1                                     | 51Ω电阻×1                                       | 面包板连接线若干                                |
+| ![](media/fafcb6686704ebe7a59f248b38db7699.png) | ![](media/034df31c94a5fda83f4d81cb4f03b0e7.png) | ![](media/8386518faa484e3b1c57285c59764711.png) | ![](media/25213e86ad71f74fb7331389a46b99b5.jpg) | ![](media/252218acc824556deded0388b02a891d.jpg) | ![](media/1436a5779d7f3eb3792c3ebc2d53afd3.png) |
+| S8050三极管×1                                   | 面包板×1                                        | 公对母杜邦若干                                  | micro USB数据线×1                               | 6节5号AA电池盒×1                                | 5号AA电池（套件不包含，需要自备）×6             |
 
 实验原理图：
 
@@ -2113,11 +2113,11 @@ LED灯点亮；反之，LED灯熄灭。
 
 实验器材：
 
-|![](media/12fcb86c28bbc00407c14d20b91eb7f9.png)|![](media/794591ef250ff8312b2377abf320a74d.jpg)|![](media/fee2c03411502974d5e4439e9c9d681c.png)|![](media/50f9e86405d0fec60f5959b9e1e7797a.png)|![](media/372d07e360ed3bc879cebc8365f8e0fc.png)|![](media/184e54047eff47e844ebea8c1b298bf7.png)|
-|-|-|-|-|-|-|
-|micro：bit主板1|扩展板×1|声音传感器模块×1|红色LED×1|220Ω电阻×1|5号AA电池×6|
-|![](media/b945a4002a6c468f6dc5d8bd50ba8ca6.png)|![](media/52bcd6aec2cf2572d4d6f9d8566801fb.png)|![](media/73ddb44cee1dee0b781b3a8053aebb12.jpg)|![](media/90bf5ac3f0673141d41408d20c722034.png)|![](media/a68522c0911ec14627edb301d221adb8.jpg)||
-|面包板×1|面包板连接线若干|micro USB数据线×1|3P连接线×1|6节5号AA电池盒×1||
+| ![](media/12fcb86c28bbc00407c14d20b91eb7f9.png) | ![](media/794591ef250ff8312b2377abf320a74d.jpg) | ![](media/fee2c03411502974d5e4439e9c9d681c.png) | ![](media/50f9e86405d0fec60f5959b9e1e7797a.png) | ![](media/372d07e360ed3bc879cebc8365f8e0fc.png) | ![](media/184e54047eff47e844ebea8c1b298bf7.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | 声音传感器模块×1                                | 红色LED×1                                       | 220Ω电阻×1                                      | 5号AA电池（套件不包含，需要自备）×6             |
+| ![](media/b945a4002a6c468f6dc5d8bd50ba8ca6.png) | ![](media/52bcd6aec2cf2572d4d6f9d8566801fb.png) | ![](media/73ddb44cee1dee0b781b3a8053aebb12.jpg) | ![](media/90bf5ac3f0673141d41408d20c722034.png) | ![](media/a68522c0911ec14627edb301d221adb8.jpg) |                                                 |
+| 面包板×1                                        | 面包板连接线若干                                | micro USB数据线×1                               | 3P连接线×1                                      | 6节5号AA电池盒×1                                |                                                 |
 
 实验原理图：
 
@@ -2442,11 +2442,11 @@ I2C通信地址: 0x27
 
 实验器材
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg)|![](media/c6d171b4340068584260edac1cce331b.png)|![](media/41db97ac7eca119a020c173e34cf9a27.jpg)|
-|-|-|-|-|-|
-|micro：bit主板1|扩展板×1|1602 LCD显示屏模块×1|4P 转杜邦线母|micro USB数据线×1|
-|![](media/3d18ab4e2613d0c0382df09cae389040.jpg)|![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png)||||
-|6节5号AA电池盒×1|5号AA电池×6||||
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg) | ![](media/c6d171b4340068584260edac1cce331b.png) | ![](media/41db97ac7eca119a020c173e34cf9a27.jpg) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | 1602 LCD显示屏模块×1                            | 4P 转杜邦线母                                   | micro USB数据线×1                               |
+| ![](media/3d18ab4e2613d0c0382df09cae389040.jpg) | ![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png) |                                                 |                                                 |                                                 |
+| 6节5号AA电池盒×1                                | 5号AA电池（套件不包含，需要自备）×6             |                                                 |                                                 |                                                 |
 
 接线图
 
@@ -2557,11 +2557,11 @@ L293D引脚图：
 
 实验器材：
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg)|![](media/28f1a46dc00c632d3203ac55b9e71797.png)![](media/794c94fc119d1e5ef81291088defa06f.png)|![](media/cad17f85b7b2d2eea1d149880cf7bb92.jpg)|![](media/22befb85bcca4bf2c043369754051daa.jpg)|![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png)|
-|-|-|-|-|-|-|-|
-|micro：bit主板1|扩展板×1|1602 LCD显示屏模块×1|4P和3P 转杜邦线母|micro USB数据线×1|水泵×1|5号AA电池×6|
-|![](media/9da6eb8212ffa9b608633623f1105c15.png)|![](media/31006aa323bd9b4d386ed02a28d45526.png)|![](media/2a6d94466a6ac5fddef7c142ff5357fc.png)|![](media/e1f08e842b2ee4430a3f6d60b1e870ae.png)|![](media/ec504b3674cf799f93802d94610dae2d.png)|![](media/c82d39317d6c83b368f39fe661a728a7.png)|![](media/3d18ab4e2613d0c0382df09cae389040.jpg)|
-|土壤湿度传感器模块×1|面包板连接线若干|水泵出水管×1|L293D驱动芯片×1|公对母杜邦线若干|面包板×1|6节5号AA电池盒×1|
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg) | ![](media/28f1a46dc00c632d3203ac55b9e71797.png)![](media/794c94fc119d1e5ef81291088defa06f.png) | ![](media/cad17f85b7b2d2eea1d149880cf7bb92.jpg) | ![](media/22befb85bcca4bf2c043369754051daa.jpg) | ![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | 1602 LCD显示屏模块×1                            | 4P和3P 转杜邦线母                                            | micro USB数据线×1                               | 水泵×1                                          | 5号AA电池（套件不包含，需要自备）×6             |
+| ![](media/9da6eb8212ffa9b608633623f1105c15.png) | ![](media/31006aa323bd9b4d386ed02a28d45526.png) | ![](media/2a6d94466a6ac5fddef7c142ff5357fc.png) | ![](media/e1f08e842b2ee4430a3f6d60b1e870ae.png)              | ![](media/ec504b3674cf799f93802d94610dae2d.png) | ![](media/c82d39317d6c83b368f39fe661a728a7.png) | ![](media/3d18ab4e2613d0c0382df09cae389040.jpg) |
+| 土壤湿度传感器模块×1                            | 面包板连接线若干                                | 水泵出水管×1                                    | L293D驱动芯片×1                                              | 公对母杜邦线若干                                | 面包板×1                                        | 6节5号AA电池盒×1                                |
 
 实验原理图：
 
@@ -2619,9 +2619,9 @@ L293D引脚图：
 
 实验器材：
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/0d44138f34688303fad2deb19aadf519.png)|![](media/b070db7928e9c16d718880652c5c30c2.jpg)|![](media/71b1ae44ce3b9acc9dbbcde2460f841e.png)|![](media/0c4c558526ab58da40758f2c27a99af5.jpg)|
-|-|-|-|-|-|-|
-|micro：bit主板1|扩展板×1|舵机×1|micro USB数据线×1|5号电池×6|6节5号AA电池盒×1|
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/0d44138f34688303fad2deb19aadf519.png) | ![](media/b070db7928e9c16d718880652c5c30c2.jpg) | ![](media/71b1ae44ce3b9acc9dbbcde2460f841e.png) | ![](media/0c4c558526ab58da40758f2c27a99af5.jpg) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | 舵机×1                                          | micro USB数据线×1                               | 5号电池（套件不包含，需要自备）×6               | 6节5号AA电池盒×1                                |
 
 实验接线图
 
@@ -2677,11 +2677,11 @@ L293D引脚图：
 
 实验器材：
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/a4dd5391ca82ce5ce34e0f20011c14c4.png)|![](media/ec504b3674cf799f93802d94610dae2d.png)|![](media/71b1ae44ce3b9acc9dbbcde2460f841e.png)|![](media/d266949bc9cdc7b5ad01bb4bd6df5f3f.jpg)|
-|-|-|-|-|-|-|
-|micro：bit主板1|扩展板×1|Keye ULN200步进电机驱动板×1|母对母面包板连接线若干|5号电池×6|6节5号AA电池盒×1|
-|![](media/179a0e03fda535e10312b499125e3fc3.png)|![](media/e1d73fd55419c7da07dbdddea4d7e7cb.png)|||||
-|Keyes 5线步进电机×1|面包板×1|||||
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/a4dd5391ca82ce5ce34e0f20011c14c4.png) | ![](media/ec504b3674cf799f93802d94610dae2d.png) | ![](media/71b1ae44ce3b9acc9dbbcde2460f841e.png) | ![](media/d266949bc9cdc7b5ad01bb4bd6df5f3f.jpg) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | Keye ULN200步进电机驱动板×1                     | 母对母面包板连接线若干                          | 5号电池（套件不包含，需要自备）×6               | 6节5号AA电池盒×1                                |
+| ![](media/179a0e03fda535e10312b499125e3fc3.png) | ![](media/e1d73fd55419c7da07dbdddea4d7e7cb.png) |                                                 |                                                 |                                                 |                                                 |
+| Keyes 5线步进电机×1                             | 面包板×1                                        |                                                 |                                                 |                                                 |                                                 |
 
 实验接线图：
 
@@ -2735,11 +2735,11 @@ L293D引脚图：
 
 实验器材：
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/81f4af09c40e6bc14f3dfdee52e8ff0c.png)|![](media/2c25c9d55d09023693ef1bcb2555c7f7.png)|![](media/0bff4f3f759b3bad95007f5a079e8e9f.png)|
-|-|-|-|-|-|
-|micro：bit主板1|扩展板×1|红色LED×1|单路继电器模块×1|公对母杜邦线若干|
-|![](media/e1d73fd55419c7da07dbdddea4d7e7cb.png)|![](media/d45516e7148c96da4a618a4d5e6c283c.png)|![](media/abaff663fd41aa97ab23002881707b2c.png)|![](media/a1315e7652708ec9d4af42f15e81ff7f.jpg)|![](media/90bf5ac3f0673141d41408d20c722034.png)|
-|面包板×1|220Ω电阻×1|5号AA电池×6|6节5号AA电池盒×1|3P连接线×1|
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/81f4af09c40e6bc14f3dfdee52e8ff0c.png) | ![](media/2c25c9d55d09023693ef1bcb2555c7f7.png) | ![](media/0bff4f3f759b3bad95007f5a079e8e9f.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | 红色LED×1                                       | 单路继电器模块×1                                | 公对母杜邦线若干                                |
+| ![](media/e1d73fd55419c7da07dbdddea4d7e7cb.png) | ![](media/d45516e7148c96da4a618a4d5e6c283c.png) | ![](media/abaff663fd41aa97ab23002881707b2c.png) | ![](media/a1315e7652708ec9d4af42f15e81ff7f.jpg) | ![](media/90bf5ac3f0673141d41408d20c722034.png) |
+| 面包板×1                                        | 220Ω电阻×1                                      | 5号AA电池（套件不包含，需要自备）×6             | 6节5号AA电池盒×1                                | 3P连接线×1                                      |
 
 实验接线图：
 
@@ -2851,11 +2851,11 @@ DS1302是一个时钟模块，其实就是像一个电子时钟，它自身带�
 
 实验器材：
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/6dab7dee80ea8b466ad25149123d8e2d.png)|![](media/62e515443d85f988d2b3b8e85464768c.png)|
-|-|-|-|-|
-|micro：bit主板1|扩展板×1|keyes 1302时钟传感器|keyes 4位数码管模块|
-|![](media/c6d171b4340068584260edac1cce331b.png)|![](media/f124d13c11265e633013f108d3c62787.png)|![](media/abaff663fd41aa97ab23002881707b2c.png)|![](media/bc8614273de49dfb433099d47885a3bc.jpg)|
-|4P 转杜邦线母|5P 转杜邦线母|5号AA电池×6|6节5号AA电池盒×1|
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/6dab7dee80ea8b466ad25149123d8e2d.png) | ![](media/62e515443d85f988d2b3b8e85464768c.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | keyes 1302时钟传感器                            | keyes 4位数码管模块                             |
+| ![](media/c6d171b4340068584260edac1cce331b.png) | ![](media/f124d13c11265e633013f108d3c62787.png) | ![](media/abaff663fd41aa97ab23002881707b2c.png) | ![](media/bc8614273de49dfb433099d47885a3bc.jpg) |
+| 4P 转杜邦线母                                   | 5P 转杜邦线母                                   | 5号AA电池（套件不包含，需要自备）×6             | 6节5号AA电池盒×1                                |
 
 实验接线图：
 
@@ -3023,11 +3023,11 @@ V1跳帽接到3.3V
 
 实验器材：
 
-|![](media/928c31e70bc73db0053059ada2386265.png)|![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg)|![](media/9e9233035db1e36685331f9ad4e5141f.png)|![](media/2bddbfb801f805cbcd3ba5c6af7b91f5.png)|![](media/016a5a1ac8ff10de9be74e379f693097.jpg)|![](media/da7600a96e043124ddb167f7c8e19d6c.png)|![](media/28fc9a283b46a2d1087d154185a67e3e.png)|
-|-|-|-|-|-|-|-|
-|micro：bit主板×1|keyes micro bit 传感器V2扩展板|L293D驱动芯片×1|小风扇×1|直流电机×1|Keye摇杆模块|5P 转杜邦母单|
-|![](media/8386518faa484e3b1c57285c59764711.png)|![](media/dd52cabc214347c3925e7878e2970768.png)|![](media/71b1ae44ce3b9acc9dbbcde2460f841e.png)|![](media/d266949bc9cdc7b5ad01bb4bd6df5f3f.jpg)|![](media/37fca6a24d17aa4e6b71a0758052e5bb.jpg)|![](media/fbd34cc5a738fe444806a14901d3b2fb.png)||
-|公对母杜邦若干|面包板连接线若干|5号电池×6|6节5号AA电池盒×1|micro USB数据线×1|面包板×1||
+| ![](media/928c31e70bc73db0053059ada2386265.png) | ![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg) | ![](media/9e9233035db1e36685331f9ad4e5141f.png) | ![](media/2bddbfb801f805cbcd3ba5c6af7b91f5.png) | ![](media/016a5a1ac8ff10de9be74e379f693097.jpg) | ![](media/da7600a96e043124ddb167f7c8e19d6c.png) | ![](media/28fc9a283b46a2d1087d154185a67e3e.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板×1                                | keyes micro bit 传感器V2扩展板                  | L293D驱动芯片×1                                 | 小风扇×1                                        | 直流电机×1                                      | Keye摇杆模块                                    | 5P 转杜邦母单                                   |
+| ![](media/8386518faa484e3b1c57285c59764711.png) | ![](media/dd52cabc214347c3925e7878e2970768.png) | ![](media/71b1ae44ce3b9acc9dbbcde2460f841e.png) | ![](media/d266949bc9cdc7b5ad01bb4bd6df5f3f.jpg) | ![](media/37fca6a24d17aa4e6b71a0758052e5bb.jpg) | ![](media/fbd34cc5a738fe444806a14901d3b2fb.png) |                                                 |
+| 公对母杜邦若干                                  | 面包板连接线若干                                | 5号电池（套件不包含，需要自备）×6               | 6节5号AA电池盒×1                                | micro USB数据线×1                               | 面包板×1                                        |                                                 |
 
 实验接线图
 
@@ -3065,11 +3065,11 @@ V1跳帽接到3.3V
 
 实验器材：
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg)|![](media/c6d171b4340068584260edac1cce331b.png)|
-|-|-|-|-|
-|micro：bit主板1|扩展板×1|1602 LCD显示屏模块×1|4P 转杜邦线母×|
-|![](media/ad4993888b6d746791dc091864301a09.jpg)|![](media/74781515768cfa2af50bad0fdb1f9f2d.jpg)|![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png)|![](media/26a5c8edd663c76f77bc75671d378c63.png)|
-|micro USB数据线×1|6节5号AA电池盒×1|5号AA电池×6|keyes HC-SR04超声波传感器|
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg) | ![](media/c6d171b4340068584260edac1cce331b.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | 1602 LCD显示屏模块×1                            | 4P 转杜邦线母×                                  |
+| ![](media/ad4993888b6d746791dc091864301a09.jpg) | ![](media/74781515768cfa2af50bad0fdb1f9f2d.jpg) | ![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png) | ![](media/26a5c8edd663c76f77bc75671d378c63.png) |
+| micro USB数据线×1                               | 6节5号AA电池盒×1                                | 5号AA电池（套件不包含，需要自备）×6             | keyes HC-SR04超声波传感器                       |
 
 实验接线图：
 
@@ -3129,11 +3129,11 @@ V1跳帽接到3.3V
 
 实验器材：
 
-|![](media/1afad67218b18e282facaa116d7db6f4.png)|![](media/4146163f089c50ed3c35849a8a493b4d.jpg)|![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg)|![](media/c6d171b4340068584260edac1cce331b.png)|![](media/0d44138f34688303fad2deb19aadf519.png)|
-|-|-|-|-|-|
-|micro：bit主板1|扩展板×1|1602 LCD显示屏模块×1|4P 转杜邦线母×|舵机×1|
-|![](media/ad4993888b6d746791dc091864301a09.jpg)|![](media/74781515768cfa2af50bad0fdb1f9f2d.jpg)|![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png)|![](media/26a5c8edd663c76f77bc75671d378c63.png)||
-|micro USB数据线×1|6节5号AA电池盒×1|5号AA电池×6|keyes HC-SR04超声波传感器||
+| ![](media/1afad67218b18e282facaa116d7db6f4.png) | ![](media/4146163f089c50ed3c35849a8a493b4d.jpg) | ![](media/948c4fe60cbe6b6ecaffa3a0eab24d20.jpg) | ![](media/c6d171b4340068584260edac1cce331b.png) | ![](media/0d44138f34688303fad2deb19aadf519.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板1                                 | 扩展板×1                                        | 1602 LCD显示屏模块×1                            | 4P 转杜邦线母×                                  | 舵机×1                                          |
+| ![](media/ad4993888b6d746791dc091864301a09.jpg) | ![](media/74781515768cfa2af50bad0fdb1f9f2d.jpg) | ![](media/8c76e44a381dd786f7e5ad6e81c7b3ab.png) | ![](media/26a5c8edd663c76f77bc75671d378c63.png) |                                                 |
+| micro USB数据线×1                               | 6节5号AA电池盒×1                                | 5号AA电池（套件不包含，需要自备）×6             | keyes HC-SR04超声波传感器                       |                                                 |
 
 实验接线图：
 
@@ -3196,13 +3196,13 @@ code”。在Linux系统上，“mu_code”目录的路径是“~/home/mu_code�
 
 实验器材
 
-|![](media/928c31e70bc73db0053059ada2386265.png)|![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg)|![](media/02702806aa65e1459bcaa8c11b0278c1.jpg)|![](media/e9d31cb759077e42a3eb947de43b2127.jpg)|![](media/6040345828d65bf3bfbbf8545242593f.png)|
-|-|-|-|-|-|
-|micro：bit主板×1|keyes micro bit 传感器V2扩展板|micro USB数据线×1|1602 LCD显示屏模块×1|keyes 4位数码管模块×1|
-|![](media/272158e4e5aa329b0a7b05f8b3b174d1.png)|![](media/26a5c8edd663c76f77bc75671d378c63.png)|![](media/0d44138f34688303fad2deb19aadf519.png)|![](media/fee2c03411502974d5e4439e9c9d681c.png)|![](media/6dab7dee80ea8b466ad25149123d8e2d.png)|
-|keyes人体红外传感器模块×1|keyes HC-SR04超声波传感器|舵机×1|声音传感器模块×1|keyes 1302时钟传感器|
-|![](media/c36dfd4b0664956bba3d43ce7356d96f.png)|![](media/deb46d0c2b2eeef935061c6047b9d738.jpg)|![](media/d681795d1db591c78ef9c35d914629e3.png)|![](media/f124d13c11265e633013f108d3c62787.png)|![](media/5220f8e97e7146aa597f1daa1ef0013f.png)|
-|5号AA电池×6|6节5号AA电池盒×1|4P 转杜邦线母×3|5P 转杜邦线母×1|3P 转杜邦线母×2|
+| ![](media/928c31e70bc73db0053059ada2386265.png) | ![](media/fa5b6b8e82566ea6828c90fc7dffd1bd.jpg) | ![](media/02702806aa65e1459bcaa8c11b0278c1.jpg) | ![](media/e9d31cb759077e42a3eb947de43b2127.jpg) | ![](media/6040345828d65bf3bfbbf8545242593f.png) |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| micro：bit主板×1                                | keyes micro bit 传感器V2扩展板                  | micro USB数据线×1                               | 1602 LCD显示屏模块×1                            | keyes 4位数码管模块×1                           |
+| ![](media/272158e4e5aa329b0a7b05f8b3b174d1.png) | ![](media/26a5c8edd663c76f77bc75671d378c63.png) | ![](media/0d44138f34688303fad2deb19aadf519.png) | ![](media/fee2c03411502974d5e4439e9c9d681c.png) | ![](media/6dab7dee80ea8b466ad25149123d8e2d.png) |
+| keyes人体红外传感器模块×1                       | keyes HC-SR04超声波传感器                       | 舵机×1                                          | 声音传感器模块×1                                | keyes 1302时钟传感器                            |
+| ![](media/c36dfd4b0664956bba3d43ce7356d96f.png) | ![](media/deb46d0c2b2eeef935061c6047b9d738.jpg) | ![](media/d681795d1db591c78ef9c35d914629e3.png) | ![](media/f124d13c11265e633013f108d3c62787.png) | ![](media/5220f8e97e7146aa597f1daa1ef0013f.png) |
+| 5号AA电池（套件不包含，需要自备）×6             | 6节5号AA电池盒×1                                | 4P 转杜邦线母×3                                 | 5P 转杜邦线母×1                                 | 3P 转杜邦线母×2                                 |
 
 实验接线图
 
